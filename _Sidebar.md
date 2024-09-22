@@ -10,8 +10,8 @@
 
 
 # 📝 Requirements
-### <a href="">🎨Figma</a>
-### <a href="">✏️Backlog</a>
+### <li><a href="">🎨Figma</a></li>
+### <li><a href="">✏️Backlog</a></li>
 
 # ✍Progress
 <details>
