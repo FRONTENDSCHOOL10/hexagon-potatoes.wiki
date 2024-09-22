@@ -10,8 +10,8 @@
 
 
 # 📝 Requirements
-### <li><a href="">🎨Figma</a></li>
-### <li><a href="">✏️Backlog</a></li>
+<li><a href="">🎨Figma</a></li>
+<li><a href="">✏️Backlog</a></li>
 
 # ✍Progress
 <details>
@@ -45,5 +45,5 @@
 </details>
 
 # 🤝Rules
-### <a href="">git convention</a>
-### <a href="">code rules</a>
+<li><a href="">git convention</a></li>
+<li><a href="">code rules</a></li>
