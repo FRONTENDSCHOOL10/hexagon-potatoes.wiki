@@ -45,5 +45,5 @@
 </details>
 
 # 🤝Rules
-<li><a href="">git convention</a></li>
-<li><a href="">code rules</a></li>
+<li><a href="">✔git convention</a></li>
+<li><a href="">✔code rules</a></li>
