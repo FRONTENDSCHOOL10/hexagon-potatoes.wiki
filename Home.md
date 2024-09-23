@@ -1,8 +1,9 @@
 React Project 6조 
 육각형 감자조🥔
 
-멋쟁이 사자 프론트엔드 스쿨 10기 파이널 프로젝트 6조의 위키입니다.
-
+멋쟁이 사자 프론트엔드 스쿨 10기 파이널 프로젝트 6조의 위키입니다. <br/>
+![Group 1171276272](https://github.com/user-attachments/assets/d924b73c-ed63-4c89-92cd-a7de7a597b51)
+<br/>
 |<img width="200px" height="200px" src="https://github.com/user-attachments/assets/225fac5a-0bf6-4055-95c6-c0aabeb572b5" alt="재명 프사"/>|<img width="200px" height="200px" src="https://github.com/user-attachments/assets/82b7fddf-9035-403c-b0e9-2a1caafb74e2" alt="진 프사"/>|<img width="200px" height="200px" src="" alt="주비 프사"/>|<img width="200px" height="200px" src="https://media.discordapp.net/attachments/1276470760936050740/1287683736170922024/22FF3D75-C234-419D-A4EB-58F61C92FE8A.webp?ex=66f2706e&is=66f11eee&hm=83882e8b6830f8d6ace19193979d1182cfbc2b749508224cf4c5328e77455f11&=&animated=true&width=559&height=559" alt="소현 프사"/>|
 |:---:|:---:|:---:|:---:|
 |조장|문서 정리, 디자인|조원들 도와주기|스크럼 마스터|
