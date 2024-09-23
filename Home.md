@@ -3,9 +3,9 @@ React Project 6조
 
 멋쟁이 사자 프론트엔드 스쿨 10기 파이널 프로젝트 6조의 위키입니다.
 
-|<img width="200px" height="200px" src="" alt="재명 프사"/>|<img width="200px" height="200px" src="https://media.discordapp.net/attachments/1276470760936050740/1287629834918563911/study.png?ex=66f23e3b&is=66f0ecbb&hm=1898fe681abc19013a789729e4a258bd2b291327b8f2d18792dec5775e31b5e6&=&format=webp&quality=lossless" alt="진 프사"/>|<img width="200px" height="200px" src="" alt="주비 프사"/>|<img width="200px" height="200px" src="" alt="소현 프사"/>|
+|<img width="200px" height="200px" src="https://github.com/user-attachments/assets/225fac5a-0bf6-4055-95c6-c0aabeb572b5" alt="재명 프사"/>|<img width="200px" height="200px" src="https://github.com/user-attachments/assets/82b7fddf-9035-403c-b0e9-2a1caafb74e2" alt="진 프사"/>|<img width="200px" height="200px" src="" alt="주비 프사"/>|<img width="200px" height="200px" src="" alt="소현 프사"/>|
 |:---:|:---:|:---:|:---:|
-|조장|문서 정리, 디자인|깍두기!|스크럼 마스터|
+|조장|문서 정리, 디자인|조원들 도와주기|스크럼 마스터|
 
 ---
 ## 데일리 스크럼
