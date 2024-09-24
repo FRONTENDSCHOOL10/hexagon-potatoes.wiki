@@ -23,5 +23,5 @@
 
 > **feature/기능/ 해당 개발자 이름**
 
-ex ) 주비가 로그인페이지를 만드는 브랜치 : feature/login/jubi
+_ex ) 주비가 로그인페이지를 만드는 브랜치 : feature/login/jubi_
 
