@@ -1,14 +1,27 @@
-React Project 6조 
-육각형 감자조🥔
+<div align="center">
 
-멋쟁이 사자 프론트엔드 스쿨 10기 파이널 프로젝트 6조의 위키입니다. <br/>
-![Group 1171276272](https://github.com/user-attachments/assets/d924b73c-ed63-4c89-92cd-a7de7a597b51)
-<br/>
-|<img width="200px" height="200px" src="https://github.com/user-attachments/assets/225fac5a-0bf6-4055-95c6-c0aabeb572b5" alt="재명 프사"/>|<img width="200px" height="200px" src="https://github.com/user-attachments/assets/82b7fddf-9035-403c-b0e9-2a1caafb74e2" alt="진 프사"/>|<img width="200px" height="200px" src="" alt="주비 프사"/>|<img width="200px" height="200px" src="https://media.discordapp.net/attachments/1276470760936050740/1287683736170922024/22FF3D75-C234-419D-A4EB-58F61C92FE8A.webp?ex=66f2706e&is=66f11eee&hm=83882e8b6830f8d6ace19193979d1182cfbc2b749508224cf4c5328e77455f11&=&animated=true&width=559&height=559" alt="소현 프사"/>|
+# React Project 6조
+### 육각형 감자조🥔
+### 멋쟁이 사자 프론트엔드 스쿨 10기 파이널 프로젝트 6조의 위키입니다. <br/>
+
+|<img width="200px" height="200px" src="https://github.com/user-attachments/assets/225fac5a-0bf6-4055-95c6-c0aabeb572b5" alt="재명 프사"/>|<img width="200px" height="200px" src="https://github.com/user-attachments/assets/82b7fddf-9035-403c-b0e9-2a1caafb74e2" alt="진 프사"/>|<img width="200px" height="200px" src="https://github.com/user-attachments/assets/5dea61d7-b8de-4127-bfa8-e1e92935928c" alt="주비 프사"/>|<img width="200px" height="200px" src="https://media.discordapp.net/attachments/1276470760936050740/1287683736170922024/22FF3D75-C234-419D-A4EB-58F61C92FE8A.webp?ex=66f2706e&is=66f11eee&hm=83882e8b6830f8d6ace19193979d1182cfbc2b749508224cf4c5328e77455f11&=&animated=true&width=559&height=559" alt="소현 프사"/>|
 |:---:|:---:|:---:|:---:|
+|<a href="https://github.com/A-Jamong">안재명</a>|<a href="https://github.com/jinjintv">유진</a>|<a href="https://github.com/JubiJung">정주비</a>|<a href="https://github.com/minimumchoi">최소현</a>|
 |조장|문서 정리, 디자인|조원들 도와주기|스크럼 마스터|
 
 ---
+<br/>
+
+## 직구를 쉽고 저렴하게! Shipmate🐑📦
+### <a href="https://sheepmate.netlify.app/">🎉배포 페이지🎉</a>
+<a href="https://sheepmate.netlify.app/"><img src="https://github.com/user-attachments/assets/d924b73c-ed63-4c89-92cd-a7de7a597b51"/></a>
+### <a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes">**✌Shipmate Readme✌**</a>
+### <a href="https://www.canva.com/design/DAGRZEVQ6jc/OZ0epG9TB_E13PW2ZF8MIg/edit">**최종 발표✨**</a>
+
+<br/>
+
+---
+
 ## 데일리 스크럼
 
 ### 8월
@@ -31,4 +44,7 @@ React Project 6조
 |14|<a href="#">15</a>|16|17|<a href="#">18</a>|<a href="#">19</a>|<a href="#">20</a>|
 |21|22|23|24|25|26|27|
 |28|29|30| | | | |
+
+</div>
+
 
