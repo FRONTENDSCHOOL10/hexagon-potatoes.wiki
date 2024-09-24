@@ -2,7 +2,7 @@
 
 
 # 📆 Planning
-<li><a href="">프로토 타입</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85-%EA%B5%AC%EC%83%81">프로토 타입</a></li>
 <li><a href="">메뉴트리</a></li>
 <li><a href="">플로우차트</a></li>
 
