@@ -45,5 +45,6 @@
 </details>
 
 # 🤝Rules
-<li><a href="">✔git convention</a></li>
-<li><a href="">✔code rules</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/git-convention">✔git convention</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/coding-rules">✔code rules</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/%ED%85%9C%ED%94%8C%EB%A6%BF,-%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4,-%EB%9D%BC%EB%B2%A8">✔template, mile stone, label</a></li>
