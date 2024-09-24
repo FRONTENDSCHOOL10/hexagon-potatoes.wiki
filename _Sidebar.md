@@ -2,7 +2,7 @@
 
 
 # 📆 Planning
-<li><a href="">주요 목표</a></li>
+<li><a href="">프로토 타입</a></li>
 <li><a href="">메뉴트리</a></li>
 <li><a href="">플로우차트</a></li>
 
