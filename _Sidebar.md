@@ -32,8 +32,8 @@
 <details>
 <summary>📝피드백</summary>
 <ul>
-<li><a href="#">1차 피드백</a></li>
-<li><a href="#">2차 피드백</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/1%EC%B0%A8-%ED%94%BC%EB%93%9C%EB%B0%B1">1차 피드백</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/2%EC%B0%A8-%ED%94%BC%EB%93%9C%EB%B0%B1">2차 피드백</a></li>
 </ul>
 </details>
 
