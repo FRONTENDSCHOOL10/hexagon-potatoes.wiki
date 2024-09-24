@@ -1,5 +1,12 @@
 # <a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki">📌Home</a>
 
+
+# 📆 Planning
+<li><a href="">주요 목표</a></li>
+<li><a href="">메뉴트리</a></li>
+<li><a href="">플로우차트</a></li>
+
+
 # 📝 Requirements
 <li><a href="https://www.figma.com/design/Vq7P8yJgJS8YUrCj2wxjRX/6%EC%A1%B0-%ED%94%BC%EA%B7%B8%EB%A7%88?node-id=470-8288&node-type=frame&t=c8RX1TpiBYFT6m0V-0">🎨Figma</a></li>
 <li><a href="https://docs.google.com/spreadsheets/d/1gp60YkW7R4vmpRJAQgifUH_yJ55SF3BNWNkXSuuYEu8/pubhtml?gid=0&single=true">✏️Backlog</a></li>
