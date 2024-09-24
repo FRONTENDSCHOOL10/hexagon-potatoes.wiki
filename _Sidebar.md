@@ -1,38 +1,31 @@
-# <a href="">📌Home</a>
-
-# 📆 Planning
-<li><a href="">프로젝트 설계</a></li>
-<li><a href="">아키텍처</a></li>
-<li><a href="">컴포넌트</a></li>
-<li><a href="">폴더구조</a></li>
-<li><a href="">API 명세서</a></li>
-<li><a href="">기술 스택</a></li>
-
+# <a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki">📌Home</a>
 
 # 📝 Requirements
-<li><a href="">🎨Figma</a></li>
-<li><a href="">✏️Backlog</a></li>
+<li><a href="https://www.figma.com/design/Vq7P8yJgJS8YUrCj2wxjRX/6%EC%A1%B0-%ED%94%BC%EA%B7%B8%EB%A7%88?node-id=470-8288&node-type=frame&t=c8RX1TpiBYFT6m0V-0">🎨Figma</a></li>
+<li><a href="https://docs.google.com/spreadsheets/d/1gp60YkW7R4vmpRJAQgifUH_yJ55SF3BNWNkXSuuYEu8/pubhtml?gid=0&single=true">✏️Backlog</a></li>
+
 
 # ✍Progress
 <details>
 <summary>📝데일리 스크럼</summary>
 <ul>
 <li><a href="#">8월 26일</a></li>
-<li><a href="#">8월 27일</a></li>
-<li><a href="#">8월 28일</a></li>
-<li><a href="#">8월 29일</a></li>
-<li><a href="#">9월 3일</a></li>
-<li><a href="#">9월 4일</a></li>
-<li><a href="#">9월 5일</a></li>
-<li><a href="#">9월 6일</a></li>
-<li><a href="#">9월 9일</a></li>
-<li><a href="#">9월 11일</a></li>
-<li><a href="#">9월 12일</a></li>
-<li><a href="#">9월 15일</a></li>
-<li><a href="#">9월 17일</a></li>
-<li><a href="#">9월 18일</a></li>
-<li><a href="#">9월 19일</a></li>
-<li><a href="#">9월 20일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-08-27-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">8월 27일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-08-28-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">8월 28일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-08-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">8월 29일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-03-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 3일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-04-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 4일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-05-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 5일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-06-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 6일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-09-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 9일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-11-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 11일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-12-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 12일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-15-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 15일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-17-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 17일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-18-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 18일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-19-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 19일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-20-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 20일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-23-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9월 23일</a></li>
 </ul>
 </details>
 
