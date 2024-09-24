@@ -32,17 +32,17 @@
 |5|6|7|8|9|10|11|
 |12|13|14|15|16|17|18|
 |19|20|21|22|23|24|25|
-|<a href="#">26</a>|<a href="#">27</a>|<a href="#">28</a>|<a href="#">29</a>|30|31| |
+|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki#">26</a>|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-08-27-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">27</a>|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-08-28-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">28</a>|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-08-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">29</a>|30|31| |
 
 
 ### 9월
 
 |일|월|화|수|목|금|토|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| |1|<a href="#">2</a>|<a href="#">3</a>|<a href="#">4</a>|<a href="#">5</a>|6|
-|7|8|<a href="#">9</a>|10|<a href="#">11</a>|<a href="#">12</a>|13|
-|14|<a href="#">15</a>|16|17|<a href="#">18</a>|<a href="#">19</a>|<a href="#">20</a>|
-|21|22|23|24|25|26|27|
+| |1|2|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-03-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">3</a>|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-04-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">4</a>|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-05-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">5</a>|6|
+|7|8|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-09-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">9</a>|10|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-11-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">11</a>|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-12-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">12</a>|13|
+|14|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-15-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">15</a>|16|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-17-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">17</a>|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-18-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">18</a>|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-19-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">19</a>|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-20-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">20</a>|
+|21|22|<a href="https://github.com/FRONTENDSCHOOL10/hexagon-potatoes/wiki/24-09-23-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">23</a>|24|25|26|27|
 |28|29|30| | | | |
 
 </div>
